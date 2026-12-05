@@ -6,6 +6,9 @@
 
 A Python-based multimodal AI agent that transforms simple creative prompts into cinema-grade desktop wallpapers featuring a surfing cat against an iconic California beach backdrop.
 
+
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/e19a71f8-cfe8-4792-8238-365482687feb" />
+
 ---
 
 ## 🏗️ Architecture & Design
