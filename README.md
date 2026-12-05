@@ -35,6 +35,9 @@ cat-surfing-agent/
 └── main.py               # CLI entry point
 
 
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/04940d72-fa1f-4645-b02f-d2ca974583f8" />
+
+
 Architecture & Design
 This project implements a multimodal AI agent in Python capable of interpreting creative prompts, refining scene specifications via an LLM, and generating high-resolution visual assets (specifically a cat surfing against a California beach wallpaper backdrop).
 
