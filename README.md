@@ -1,6 +1,32 @@
 # cat-surfing-with-AWS------Multi-model-
 
 
+
+# 🏄‍♂️🐱 California Surfing Cat — Multimodal AI Agent
+
+A Python-based multimodal AI agent that transforms simple creative prompts into cinema-grade desktop wallpapers featuring a surfing cat against an iconic California beach backdrop.
+
+---
+
+## 🏗️ Architecture & Design
+
+This project implements a two-stage multimodal pipeline:
+
+1. **Prompt & Scene Architect (Text LLM):** Uses `gemini-2.5-flash` to expand a brief user concept into detailed photographic, lighting, and artistic specifications (e.g., golden hour Malibu lighting, dynamic water spray, surf photography lens).
+2. **Visual Synthesis Engine (Image Generation Model):** Uses the Google GenAI SDK (`google-genai`) with `imagen-3.0-generate-002` to synthesize the final 16:9 desktop wallpaper and save it locally.
+
+---
+
+## 📁 Project Structure
+
+```text
+cat-surfing-agent/
+├── .env.example          # Environment variable template
+├── requirements.txt      # Project dependencies
+├── config.py             # Configuration & model settings
+├── agent.py              # Core AI Agent logic (Prompt refinement + Image generation)
+└── main.py               # CLI entry point
+
 cat-surfing-agent/
 ├── .env.example          # Environment variable template
 ├── requirements.txt      # Project dependencies
