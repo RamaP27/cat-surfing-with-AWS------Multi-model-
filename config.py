@@ -14,8 +14,10 @@ class AgentConfig:
     aspect_ratio: str = "16:9"  # Standard desktop wallpaper aspect ratio
 
     def validate(self) -> None:
-        if not self.api_key:
+        api_key = self.api_key.strip()
+        if not api_key or api_key.lower() == "your_gemini_api_key_here":
             raise ValueError(
-                "GEMINI_API_KEY is missing. Please set it in your .env file or environment."
+                "GEMINI_API_KEY is missing or still set to the example placeholder. "
+                "Add a valid Gemini API key to your .env file or environment."
             )
         os.makedirs(self.output_dir, exist_ok=True)

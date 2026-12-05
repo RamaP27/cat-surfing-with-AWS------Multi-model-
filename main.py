@@ -32,10 +32,9 @@ def parse_args() -> argparse.Namespace:
 def main() -> None:
     args = parse_args()
 
-    config = AgentConfig(aspect_ratio=args.aspect_ratio)
-    agent = SurfingCatWallpaperAgent(config=config)
-
     try:
+        config = AgentConfig(aspect_ratio=args.aspect_ratio)
+        agent = SurfingCatWallpaperAgent(config=config)
         saved_file = agent.generate_wallpaper(
             concept=args.concept,
             vibe=args.vibe,
